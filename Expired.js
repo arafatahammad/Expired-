@@ -1,0 +1,1 @@
+{ "showDialog": false, "latestVersionCode": 2, "latestVersionName": "1.1", "title": "UPDATE AVAILABLE", "message": "Get the newest features and improvements.", "UpdateButtonText": "DOWNLOAD", "UpdateButtonUrl": "https://t.me/dp_mods" }
